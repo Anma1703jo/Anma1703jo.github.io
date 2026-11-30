@@ -1,0 +1,60 @@
+header {
+    position: static;
+    text-align: center;
+    width: 100%;
+}
+
+
+h1 {
+    padding: 0.2em;
+    font-size: 2rem;
+    font-family: 'Times New Roman', serif;
+    margin-top: 0;
+    margin-bottom: 0;
+}
+
+.nav-menu {
+    list-style: none;
+    padding: 1rem;
+    margin: 0;
+    display: flex;
+    justify-content: space-between;
+    gap: 1rem;
+}
+
+.greeting {
+    text-align: center;
+    position: relative;
+    padding-bottom: 1rem;
+}
+
+.text-image-row {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 1rem;
+    margin-bottom: 1rem;
+}
+
+.card {
+    flex-direction: row;
+    display: flex;
+    justify-content: space-around;
+    gap: 1rem;
+    padding-bottom: 15px;
+}
+
+.finish-row {
+    flex-direction: row;
+    display: flex;
+    justify-content: space-between;
+    padding-bottom: 0;
+    margin-bottom: 0;
+    gap: 1rem;
+}
+
+.ornament-image {
+    width: 100px;
+    height: auto;
+}
+

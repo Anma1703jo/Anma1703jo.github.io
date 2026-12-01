@@ -1,20 +1,47 @@
+body {
+    background-color: #8FA89A;
+    margin: 0;
+}
+
 header {
+    font-family: 'Josefin Sans', sans-serif;
+    font-size: 1.5rem;
+    font-weight: 500;
     text-align: center;
     top: 1em;
     width: 100%;
     padding: 5px;
-    border: 3px solid darkblue;
+    border-bottom: 2px solid#2A3052;
+    background-color: #5E7A6B;
 }
 
 h1 {
+    font-family: 'Cardo', serif;
+    text-align: center;
+    color: #2A3052;
     padding: 0.25em;
-    font-size: 2rem;
-    font-family: 'Times New Roman', serif;
+    font-size: 2cap;
     margin-top: 0;
     margin-bottom: 0;
 }
 
+h2 {
+    font-family: 'Cardo', serif;
+    color: #2A3052;
+    padding: 0.25em;
+    font-size: 3;
+}
+
+.logopart {
+    width: fit-content;    
+    margin: 0 auto;          
+    padding: 1rem;
+    background-color: lightyellow;
+}
+
 .nav-menu {
+    font-family: 'Cardo', serif;
+    font-size: 1.2rem;
     position: center;
     list-style: none;
     padding: 1rem;
@@ -22,9 +49,18 @@ h1 {
     justify-content: space-around;
 }
 
+.menu-items {
+    text-decoration: none;
+    color: #2A3052;
+    line-height: 2.2;
+    background-color: #DDE6E0;
+    width: 100%;
+    border: 2px solid #2A3052;
+}
 
 main {
-    padding: 5em;
+    font-family: 'Josefin Sans', sans-serif;
+    padding: 5rem;
     position:  center;
 }
 
@@ -33,7 +69,8 @@ main {
     justify-content: center;
     gap: 1rem;
     margin-bottom: 1rem;
-    border: 3px solid darkblue;
+    border: 3px solid #2A3052;
+    background-color:  #DDE6E0;
 }
 
 .text-content {
@@ -46,8 +83,11 @@ main {
 }
 
 .gallery {
+    text-align: center;
+    margin-top: 2rem;
     padding: 50px;
-    border: 3px solid darkblue;
+    border: 3px solid #2A3052;
+    background-color:#EBD27A;
 }
 
 .card-grid {
@@ -59,12 +99,13 @@ main {
 }
 
 .card {
-    border: 2px solid darkblue;
-    padding: 1rem;
+    height: 350px;
+    border: 2px solid #2A3052;
 }
 
 .button {
-    border: 2px solid darkblue;
+    border: 2px solid #2A3052;
+    background-color: #5F73B8;
     font: 1.2em sans-serif;
     height: 3rem;
     display: flex;
@@ -76,37 +117,77 @@ main {
 
 .button-text {
     font-size: 1.2rem;
-    font-weight: bold;
+    color: #fffffff3;
     line-height: 2;
     text-align: center;
 }
 
 .wannado {
+    margin-top: 2rem;
     text-align: center;
-    border: 3px solid darkblue;
+    border: 3px solid #2A3052;
     padding: 1rem;
-}
-
-.wannado-image {
-    position: absolute;
-    z-index: 0;
-    width: 100%;
-    height: 100%;
     background-image: url('../images/portraitwannado.png');
-    background-size: cover;
-    background-position: center;
-}       
-.text {
-    position: relative;
-    z-index: 1;
-    color: black;
-    padding: 20px;
+    background-size: scale-down;
+    background-repeat: no-repeat;
+    background-position: right;
+    background-color: #d9c1b1;
 }
 
+.wannado-text {
+    text-align: left;
+    line-height: 1.6;
+    width: 40%;
+    overflow-wrap: normal;
+    margin-top: 10rem;
+    margin-left: 2rem;
+    margin-right: 3rem;
+}
 
+.contact {
+    text-align: center;
+    margin-top: 2rem;
+    border: 3px solid #2A3052;
+    padding: 1rem;
+    background-color: #d9c1b1;
+}
+
+.buttones {
+    border: 2px solid #2A3052;
+    background-color: #5F73B8;
+    font: 1.2em sans-serif;
+    height: 3rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    width: 25rem;
+    margin: 0 auto 0.5rem;
+}
+
+footer {
+    margin: 0;
+    padding: 0;
+}
 
 .finish-row {
-    flex-direction: row;
     display: flex;
-    justify-content: center;
+    justify-content: space-between;  
+    align-items: flex-end;        
+    width: 100%;
+}
+
+.finish-row img {
+    display: block;
+}                
+
+.finish-row img.floral-left, .finish-row img.floral-right {
+    height: 650px;                  
+    width: auto;
+}
+
+.finish-row img.ornament {
+    height: 250px;
+    width: auto;
+    margin-bottom: 100px;  
 }
